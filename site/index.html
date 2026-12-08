@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Invitación de Graduación</title>
+<meta name="description" content="Estás invitado a la ceremonia de graduación de Juan Gabriel Hilari Pacosillo · 19 de diciembre de 2026">
+<meta name="theme-color" content="#0a1530">
+<meta property="og:title" content="Estás invitado a mi graduación 🎓">
+<meta property="og:description" content="Juan Gabriel Hilari Pacosillo · 19 de diciembre de 2026">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E🎓%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="lock">
+
+<!-- Iconos SVG reutilizables -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <symbol id="i-cap" viewBox="0 0 200 150"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M100 14 L192 50 L100 86 L8 50 Z"/><path d="M44 68 L44 106 Q100 136 156 106 L156 68"/><circle cx="100" cy="50" r="4"/><path d="M100 50 L172 62 L172 112 M172 112 L164 140 M172 112 L172 142 M172 112 L180 140"/></g></symbol>
+ <symbol id="i-cal" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><rect x="14" y="20" width="72" height="66" rx="8"/><path d="M14 40 H86 M32 10 V28 M68 10 V28"/><path d="M50 52 l5 10 11 2 -8 8 2 11 -10 -6 -10 6 2 -11 -8 -8 11 -2z"/></g></symbol>
+ <symbol id="i-pin" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round"><path d="M50 94 L22 54 Q12 38 22 24 Q34 8 50 8 Q66 8 78 24 Q88 38 78 54 Z"/><path d="M22 24 L50 40 L78 24 M50 40 V94 M22 54 L50 40 L78 54"/><circle cx="50" cy="26" r="6"/></g></symbol>
+ <symbol id="i-glass" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M28 14 H52 L50 40 Q40 52 30 40 Z"/><path d="M40 52 V78 M30 80 H50"/><path d="M62 24 H86 L84 50 Q74 62 64 50 Z" transform="rotate(14 74 50)"/><path d="M80 62 V88 M70 90 H90" transform="rotate(14 74 50)"/><path d="M52 8 l3 6 M60 12 l-2 6 M68 8 l-1 6"/></g></symbol>
+ <symbol id="i-mail" viewBox="0 0 100 100"><g fill="none" stroke="currentColor" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"><path d="M10 38 L50 12 L90 38 V84 H10 Z"/><path d="M10 38 L50 64 L90 38 M10 84 L40 58 M90 84 L60 58"/><path d="M34 34 L50 26 L66 34 L50 42Z"/></g></symbol>
+</svg>
+
+<!-- ============ PANTALLA DE APERTURA (sobre) ============ -->
+<section id="intro" class="intro">
+  <svg class="ic gold" style="width:62px"><use href="#i-cap"/></svg>
+  <p class="script intro-t">Estás invitado a la<br>ceremonia de graduación…</p>
+  <div class="env" id="env">
+    <div class="e-back"></div>
+    <div class="e-card"><div><span class="script">Estás invitado a la ceremonia de</span><b class="script gt">Graduación</b></div></div>
+    <div class="e-l"></div><div class="e-r"></div><div class="e-b"></div>
+    <div class="e-flap"></div>
+    <svg class="e-rib" viewBox="0 0 300 200" aria-hidden="true">
+      <path d="M0 0 L150 112 L300 0" fill="none" stroke="#d4b15f" stroke-width="9"/>
+      <path d="M0 0 L150 112 L300 0" fill="none" stroke="#f6e3a6" stroke-width="2.5" opacity=".7"/>
+      <path d="M150 112 L128 168 L150 154 L172 168 Z" fill="#c9a24d"/>
+      <circle cx="150" cy="112" r="16" fill="#0a1530" stroke="#d4b15f" stroke-width="4"/><circle cx="150" cy="112" r="6" fill="#6f8fe0"/>
+    </svg>
+  </div>
+  <button class="open-btn" id="abrir" type="button">CLICK PARA ABRIR…</button>
+</section>
+
+<!-- ============ PORTADA ============ -->
+<header class="hero" id="inicio">
+  <div class="stars" aria-hidden="true"></div>
+  <p class="paper reveal"><span class="script">Estás invitado a la ceremonia de</span><b class="script gt">Graduación</b></p>
+  <figure class="polaroid p-r reveal"><img id="f1" alt="Foto de Juan Gabriel" loading="lazy"></figure>
+  <div class="class reveal">
+    <svg class="ic gold"><use href="#i-cap"/></svg>
+    <span class="script gt">Class</span><span class="yr gt" id="promo"></span>
+  </div>
+  <h1 class="name script gt reveal" id="nombre"></h1>
+  <p class="lastn reveal" id="apellidos"></p>
+  <p class="sub reveal" id="subtitulo"></p>
+  <div class="pair">
+    <figure class="polaroid p-l reveal"><img id="f2" alt="Foto de Juan Gabriel" loading="lazy"></figure>
+    <figure class="polaroid p-r2 reveal"><img id="f3" alt="Foto de Juan Gabriel" loading="lazy"></figure>
+  </div>
+</header>
+
+<!-- ============ REPRODUCTOR + CUENTA REGRESIVA ============ -->
+<section class="dark center" id="musica">
+  <div class="player reveal" id="player" hidden>
+    <div class="wave" id="wave" aria-hidden="true"></div>
+    <div class="ctrl">
+      <button id="prev" aria-label="Reiniciar">⏮</button>
+      <button id="play" class="big" aria-label="Reproducir o pausar">▶</button>
+      <button id="next" aria-label="Adelantar">⏭</button>
+    </div>
+  </div>
+  <p class="msg reveal" id="mensaje"></p>
+  <p class="script gt big-s reveal">Queremos celebrar contigo</p>
+  <p class="caps reveal">ESTE DÍA TAN ESPECIAL</p>
+  <div class="cd reveal" id="cd">
+    <div><b id="d">0</b><span>DÍAS</span></div><i>:</i><div><b id="h">0</b><span>HORAS</span></div><i>:</i><div><b id="m">0</b><span>MINUTOS</span></div><i>:</i><div><b id="s">0</b><span>SEGUNDOS</span></div>
+  </div>
+</section>
+
+<!-- ============ CLARAS ============ -->
+<main class="light">
+  <section class="center" id="dia">
+    <svg class="ic gold-d reveal"><use href="#i-cal"/></svg>
+    <h2 class="script reveal">Día &amp; Hora</h2>
+    <p class="caps reveal" id="fecha"></p>
+
+    <article class="evt reveal">
+      <svg class="ic gold-d sm"><use href="#i-cap"/></svg>
+      <p class="caps">ACTO DE GRADUACIÓN</p>
+      <p class="ev-l" id="actoLugar"></p>
+      <p class="ev-h" id="actoHora"></p>
+      <a class="btn sm" id="actoMapa" target="_blank" rel="noopener" hidden>Ver ubicación</a>
+    </article>
+
+    <article class="evt reveal">
+      <svg class="ic gold-d sm"><use href="#i-glass"/></svg>
+      <p class="caps">CELEBRACIÓN FAMILIAR</p>
+      <p class="ev-l" id="fiestaLugar"></p>
+      <p class="ev-h" id="fiestaHora"></p>
+      <p class="ev-d" id="fiestaDir"></p>
+    </article>
+
+    <h3 class="script prog-t reveal">Programa del día</h3>
+    <ol class="tl reveal" id="programa"></ol>
+
+    <p class="reveal"><span class="caps"></span><br><span id="vestimenta"></span></p>
+    <p class="reveal i" id="nota"></p>
+    <button class="btn reveal" id="cal" type="button">📅 Agregar al calendario</button>
+  </section>
+
+  <section class="center" id="ubicacion">
+    <svg class="ic gold-d reveal"><use href="#i-pin"/></svg>
+    <h2 class="script reveal">Ubicación</h2>
+    <p class="caps reveal">CELEBRACIÓN FAMILIAR</p>
+    <p class="reveal"><b id="local"></b><br><span id="direccion"></span><br><small id="codigo"></small></p>
+    <a class="btn reveal" id="mapa" target="_blank" rel="noopener">Ver ubicación en Maps</a>
+  </section>
+</main>
+
+<!-- ============ FAMILIA ============ -->
+<section class="dark center" id="familia">
+  <p class="script gt big-s reveal">Con la bendición de Dios<br>y el amor de mis padres</p>
+  <div class="orn reveal"></div>
+  <p class="caps reveal">MIS PADRES</p>
+  <div id="padres" class="names reveal"></div>
+  <p class="caps reveal" style="margin-top:34px">MIS PADRINOS</p>
+  <div id="padrinos" class="names reveal"></div>
+  <div id="tortaBox" hidden>
+    <p class="caps reveal" style="margin-top:34px">PADRINOS DE TORTA</p>
+    <div id="torta" class="names reveal"></div>
+  </div>
+</section>
+
+<section class="light center" id="rsvp">
+  <svg class="ic gold-d reveal"><use href="#i-mail"/></svg>
+  <h2 class="script reveal">Confirma tu asistencia</h2>
+  <p class="reveal" id="antes"></p>
+  <button class="btn reveal" id="confirmar" type="button">Click aquí</button>
+  <p style="margin-top:40px"><a class="up" href="#inicio">Volver al inicio</a></p>
+  <p class="foot">Juan Gabriel Hilari Pacosillo · Promoción <span id="promo2"></span></p>
+</section>
+
+<!-- ============ FORMULARIO ============ -->
+<dialog id="dlg">
+  <form method="dialog" id="frm">
+    <h3 class="script">Confirmar asistencia</h3>
+    <label>Tu nombre<input id="nom" required autocomplete="name" placeholder="Nombre y apellido"></label>
+    <label>¿Cuántas personas asisten?
+      <select id="num"><option value="1">1 persona</option><option value="2">2 personas</option><option value="3">3 personas</option><option value="4">4 personas</option><option value="5">5 o más</option><option value="0">No podré asistir</option></select>
+    </label>
+    <button class="btn" id="enviar" type="submit">Enviar por WhatsApp</button>
+    <button class="cancel" type="button" id="cerrar">Cancelar</button>
+  </form>
+</dialog>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
